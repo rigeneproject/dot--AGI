@@ -316,9 +316,10 @@ Its possible contribution is methodological. Evidence of growing generality woul
 - **Model adapter.** Written for one provider and never run against the live service. It was tested with a simulated model and, for the provider-specific part, with the real client library (version 0.97.0) connected to a local stand-in server.
 - **Separated test suites.** The original v0.2 tests, the new tests and the external reviewer's package are kept in three folders. The first and third are byte-for-byte unchanged and are checked by SHA-256.
 - **Language.** Source comments, messages and prompts are in Italian.
-- **Availability.** At the time of writing, this repository contains this report but not the source code, so readers cannot yet reproduce the results from the repository alone.
+- **Availability.** The source code of version 0.2.1, its three test suites and the raw verification reports are in the [`DCEK-GES_v0.2.1`](../DCEK-GES_v0.2.1) folder of this repository. Version 0.2 is not published here, so the v0.2 columns in Sections 5 and 6 cannot be reproduced from this repository alone.
+- **Optional dependency.** Eighteen of the original tests use the `anthropic` client library against a local stand-in server. They are skipped if the library is not installed.
 
-With the source code, the checks are run from its root folder:
+Run the checks from that folder. The last command, which repeats the full mutation testing, takes several minutes:
 
 ```text
 python -B tools/run_tests.py

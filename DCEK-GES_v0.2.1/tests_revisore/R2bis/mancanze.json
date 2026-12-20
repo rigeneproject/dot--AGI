@@ -1,0 +1,59 @@
+{
+  "criterion": "Ogni scheda ha una classe, motivata da un passaggio citato dalla scheda stessa.",
+  "missing_but_verified": [
+    {
+      "read": [
+        "nodo_alfa"
+      ],
+      "missing": [
+        "nodo_beta",
+        "nodo_gamma"
+      ]
+    },
+    {
+      "read": [
+        "nodo_beta"
+      ],
+      "missing": [
+        "nodo_alfa",
+        "nodo_gamma"
+      ]
+    },
+    {
+      "read": [
+        "nodo_gamma"
+      ],
+      "missing": [
+        "nodo_alfa",
+        "nodo_beta"
+      ]
+    },
+    {
+      "read": [
+        "nodo_alfa",
+        "nodo_beta"
+      ],
+      "missing": [
+        "nodo_gamma"
+      ]
+    },
+    {
+      "read": [
+        "nodo_alfa",
+        "nodo_gamma"
+      ],
+      "missing": [
+        "nodo_beta"
+      ]
+    },
+    {
+      "read": [
+        "nodo_beta",
+        "nodo_gamma"
+      ],
+      "missing": [
+        "nodo_alfa"
+      ]
+    }
+  ]
+}

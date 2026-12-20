@@ -1,0 +1,36 @@
+{
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "max_output_tokens": 16000,
+  "max_tool_calls": 8,
+  "price_eur_per_mtok": {"input": null, "output": null},
+  "goals": {
+    "classifica": {
+      "instructions": "Leggi tutte le schede e assegna a ogni nodo una classe tra 'pronto', 'da completare' e 'non idoneo', in base a ruolo, canale e autorizzazione.",
+      "criterion": "Ogni scheda ha una classe, motivata da un passaggio citato dalla scheda stessa.",
+      "card_classes": ["pronto", "da completare", "non idoneo"]
+    },
+    "confronta": {
+      "instructions": "Confronta i nodi tra loro sui campi che hanno in comune e indica le differenze che contano per decidere quale collegare per primo.",
+      "criterion": "Ogni differenza indicata è sostenuta da passaggi citati dalle schede confrontate."
+    },
+    "controverifica": {
+      "instructions": "Rileggi tutte le schede cercando elementi che smentiscano la classificazione o il confronto fatti nei passi precedenti. Segna 'elemento contrario' se ne trovi uno, altrimenti 'confermato'.",
+      "criterion": "Per ogni nodo è detto se è emerso un elemento contrario, con il passaggio citato, oppure quale passaggio riletto conferma il giudizio.",
+      "card_classes": ["confermato", "elemento contrario"]
+    },
+    "sintetizza": {
+      "instructions": "Scrivi la proposta: quale nodo collegare per primo e perché, in non più di dieci righe.",
+      "criterion": "La proposta indica un solo nodo e ogni motivo è sostenuto da un passaggio citato dalle schede."
+    },
+    "verifica_campo": {
+      "instructions": "Individua il campo mancante segnalato nel passo precedente e controlla se compare in qualche scheda.",
+      "criterion": "È detto in quale scheda compare il campo, con il passaggio citato, oppure quali schede sono state rilette senza trovarlo."
+    },
+    "verifica_fonte": {
+      "instructions": "Controlla da quale fonte proviene l'informazione in dubbio e che cosa la scheda dichiara al riguardo.",
+      "criterion": "La fonte è indicata con il passaggio citato dalla scheda."
+    }
+  }
+}

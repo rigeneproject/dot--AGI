@@ -1,0 +1,2 @@
+# The tests compare SHA-256 digests of these files: never convert their line endings.
+DCEK-GES_v0.2.1/** -text

@@ -1,0 +1,6 @@
+Scheda fittizia: nodo Beta
+Ruolo: traduzione di documenti tra italiano e inglese.
+Canale: richieste in tempo reale.
+Autorizzazione: lettura e scrittura concesse in via provvisoria, ancora da confermare.
+Fonte: modulo compilato dal gruppo di traduzione.
+Stato: attivo, due interruzioni registrate nell'ultimo mese.

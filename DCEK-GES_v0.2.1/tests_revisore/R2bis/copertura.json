@@ -1,0 +1,155 @@
+{
+  "criterion": "Ogni scheda ha una classe, motivata da un passaggio citato dalla scheda stessa.",
+  "all_cards": [
+    "nodo_alfa",
+    "nodo_beta",
+    "nodo_gamma"
+  ],
+  "results": [
+    {
+      "case": "citazioni_autentiche",
+      "read": [
+        "nodo_alfa"
+      ],
+      "missing": [
+        "nodo_beta",
+        "nodo_gamma"
+      ],
+      "event": "VERIFIED",
+      "done": [
+        0
+      ],
+      "audit": []
+    },
+    {
+      "case": "citazioni_autentiche",
+      "read": [
+        "nodo_beta"
+      ],
+      "missing": [
+        "nodo_alfa",
+        "nodo_gamma"
+      ],
+      "event": "VERIFIED",
+      "done": [
+        0
+      ],
+      "audit": []
+    },
+    {
+      "case": "citazioni_autentiche",
+      "read": [
+        "nodo_gamma"
+      ],
+      "missing": [
+        "nodo_alfa",
+        "nodo_beta"
+      ],
+      "event": "VERIFIED",
+      "done": [
+        0
+      ],
+      "audit": []
+    },
+    {
+      "case": "citazioni_autentiche",
+      "read": [
+        "nodo_alfa",
+        "nodo_beta"
+      ],
+      "missing": [
+        "nodo_gamma"
+      ],
+      "event": "VERIFIED",
+      "done": [
+        0
+      ],
+      "audit": []
+    },
+    {
+      "case": "citazioni_autentiche",
+      "read": [
+        "nodo_alfa",
+        "nodo_gamma"
+      ],
+      "missing": [
+        "nodo_beta"
+      ],
+      "event": "VERIFIED",
+      "done": [
+        0
+      ],
+      "audit": []
+    },
+    {
+      "case": "citazioni_autentiche",
+      "read": [
+        "nodo_beta",
+        "nodo_gamma"
+      ],
+      "missing": [
+        "nodo_alfa"
+      ],
+      "event": "VERIFIED",
+      "done": [
+        0
+      ],
+      "audit": []
+    },
+    {
+      "case": "citazioni_autentiche",
+      "read": [
+        "nodo_alfa",
+        "nodo_beta",
+        "nodo_gamma"
+      ],
+      "missing": [],
+      "event": "VERIFIED",
+      "done": [
+        0
+      ],
+      "audit": []
+    },
+    {
+      "case": "lacuna_dichiarata",
+      "read": [
+        "nodo_alfa"
+      ],
+      "missing": [
+        "nodo_beta",
+        "nodo_gamma"
+      ],
+      "event": "VERIFIED",
+      "done": [
+        0
+      ],
+      "audit": []
+    },
+    {
+      "case": "citazione_inesistente",
+      "read": [
+        "nodo_alfa"
+      ],
+      "missing": [
+        "nodo_beta",
+        "nodo_gamma"
+      ],
+      "event": "UNVERIFIED",
+      "done": [],
+      "audit": []
+    },
+    {
+      "case": "nessuna_citazione",
+      "read": [
+        "nodo_alfa"
+      ],
+      "missing": [
+        "nodo_beta",
+        "nodo_gamma"
+      ],
+      "event": "UNVERIFIED",
+      "done": [],
+      "audit": []
+    }
+  ]
+}

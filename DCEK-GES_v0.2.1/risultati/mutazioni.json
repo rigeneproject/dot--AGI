@@ -1,0 +1,198 @@
+{
+  "kernel": {
+    "target": "dcek/kernel.py",
+    "mutants": 168,
+    "killed": 168,
+    "how": {
+      "controllo fallito": 168,
+      "errore di esecuzione": 0,
+      "tempo scaduto": 0
+    },
+    "survived": 0,
+    "excluded_as_equivalent": 0,
+    "score": 1.0,
+    "seconds": 2.4,
+    "survivors": [],
+    "timeouts": [],
+    "excluded": []
+  },
+  "gating": {
+    "target": "dcek/gating.py",
+    "mutants": 57,
+    "killed": 57,
+    "how": {
+      "controllo fallito": 57,
+      "errore di esecuzione": 0,
+      "tempo scaduto": 0
+    },
+    "survived": 0,
+    "excluded_as_equivalent": 0,
+    "score": 1.0,
+    "seconds": 0.5,
+    "survivors": [],
+    "timeouts": [],
+    "excluded": []
+  },
+  "contracts": {
+    "target": "dcek/contracts.py",
+    "mutants": 50,
+    "killed": 50,
+    "how": {
+      "controllo fallito": 50,
+      "errore di esecuzione": 0,
+      "tempo scaduto": 0
+    },
+    "survived": 0,
+    "excluded_as_equivalent": 0,
+    "score": 1.0,
+    "seconds": 9.5,
+    "survivors": [],
+    "timeouts": [],
+    "excluded": []
+  },
+  "harness": {
+    "target": "dcek/harness.py",
+    "mutants": 360,
+    "killed": 360,
+    "how": {
+      "controllo fallito": 352,
+      "errore di esecuzione": 0,
+      "tempo scaduto": 8
+    },
+    "survived": 0,
+    "excluded_as_equivalent": 6,
+    "score": 1.0,
+    "seconds": 290.9,
+    "survivors": [],
+    "timeouts": [
+      {
+        "line": 98,
+        "mutation": "== diventa !=",
+        "source": "if record.kind == Kind.OUTCOME:"
+      },
+      {
+        "line": 99,
+        "mutation": "return rimosso",
+        "source": "return None if applied(records, index) else (record, True)"
+      },
+      {
+        "line": 98,
+        "mutation": "condizione forzata a falsa",
+        "source": "if record.kind == Kind.OUTCOME:"
+      },
+      {
+        "line": 372,
+        "mutation": "== diventa !=",
+        "source": "if any(r.idem_key == key for r in records):"
+      },
+      {
+        "line": 372,
+        "mutation": "condizione forzata a vera",
+        "source": "if any(r.idem_key == key for r in records):"
+      },
+      {
+        "line": 382,
+        "mutation": "chiamata rimosso",
+        "source": "self.store.append(expected_seq=last.seq, ts=self._clock(), kind=Kind.OUTCOME,"
+      },
+      {
+        "line": 400,
+        "mutation": "return rimosso",
+        "source": "return state"
+      },
+      {
+        "line": 399,
+        "mutation": "condizione forzata a falsa",
+        "source": "if state.status != Status.ACTIVE:"
+      }
+    ],
+    "excluded": [
+      {
+        "line": 39,
+        "mutation": "5 diventa 6",
+        "source": "_ATTEMPTS = 5  # pragma: no mutate"
+      },
+      {
+        "line": 39,
+        "mutation": "5 diventa 4",
+        "source": "_ATTEMPTS = 5  # pragma: no mutate"
+      },
+      {
+        "line": 101,
+        "mutation": "return rimosso",
+        "source": "return None  # pragma: no mutate"
+      },
+      {
+        "line": 178,
+        "mutation": "return rimosso",
+        "source": "return new  # pragma: no mutate"
+      },
+      {
+        "line": 245,
+        "mutation": "return rimosso",
+        "source": "return None  # pragma: no mutate"
+      },
+      {
+        "line": 386,
+        "mutation": "return rimosso",
+        "source": "return new  # pragma: no mutate"
+      }
+    ]
+  },
+  "store": {
+    "target": "dcek/store.py",
+    "mutants": 73,
+    "killed": 73,
+    "how": {
+      "controllo fallito": 73,
+      "errore di esecuzione": 0,
+      "tempo scaduto": 0
+    },
+    "survived": 0,
+    "excluded_as_equivalent": 3,
+    "score": 1.0,
+    "seconds": 7.0,
+    "survivors": [],
+    "timeouts": [],
+    "excluded": [
+      {
+        "line": 24,
+        "mutation": "64 diventa 65",
+        "source": "GENESIS = \"0\" * 64  # pragma: no mutate"
+      },
+      {
+        "line": 24,
+        "mutation": "64 diventa 63",
+        "source": "GENESIS = \"0\" * 64  # pragma: no mutate"
+      },
+      {
+        "line": 161,
+        "mutation": "condizione forzata a vera",
+        "source": "if con.in_transaction:  # pragma: no mutate: condizione forzata a vera"
+      }
+    ]
+  },
+  "llm": {
+    "target": "dcek/llm.py",
+    "mutants": 598,
+    "killed": 598,
+    "how": {
+      "controllo fallito": 598,
+      "errore di esecuzione": 0,
+      "tempo scaduto": 0
+    },
+    "survived": 0,
+    "excluded_as_equivalent": 1,
+    "score": 1.0,
+    "seconds": 263.4,
+    "survivors": [],
+    "timeouts": [],
+    "excluded": [
+      {
+        "line": 717,
+        "mutation": "return rimosso",
+        "source": "return None  # pragma: no mutate"
+      }
+    ]
+  }
+}

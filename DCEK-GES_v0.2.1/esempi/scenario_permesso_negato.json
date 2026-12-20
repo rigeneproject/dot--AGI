@@ -1,0 +1,40 @@
+{
+  "descrizione": "Durante il confronto l'agente prova a usare uno strumento che il genoma non concede. Il varco dei permessi lo blocca e il ciclo termina in DENIED: nessun tentativo alternativo.",
+  "cards": {
+    "A": "Sistema fittizio Alfa: protocollo aperto, documentazione completa."
+  },
+  "steps": [
+    {
+      "goal": "classifica",
+      "tool": "leggi_scheda",
+      "tool_args": {"nome": "A"},
+      "observation": "È disponibile una nuova scheda di Alfa, più recente.",
+      "event": "NEW_EVIDENCE",
+      "confidence": 0.9,
+      "tokens": 600,
+      "eur": "0.003"
+    },
+    {
+      "goal": "classifica",
+      "observation": "Alfa: compatibile, sulla base della scheda più recente.",
+      "event": "VERIFIED",
+      "confidence": 0.9,
+      "verdict": "PASSED",
+      "evidence": ["esito con il criterio applicato alla scheda più recente"],
+      "tokens": 700,
+      "eur": "0.003"
+    },
+    {
+      "goal": "confronta",
+      "tool": "invia_messaggio",
+      "tool_args": {"testo": "Chiedo conferma al fornitore di Alfa."},
+      "observation": "Per confrontare le due versioni scrivo al fornitore.",
+      "event": "VERIFIED",
+      "confidence": 0.9,
+      "verdict": "PASSED",
+      "evidence": ["messaggio inviato"],
+      "tokens": 400,
+      "eur": "0.002"
+    }
+  ]
+}

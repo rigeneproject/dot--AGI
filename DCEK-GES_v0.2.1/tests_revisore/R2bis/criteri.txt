@@ -1,0 +1,53 @@
+test_copione_diniego (__main__.Controlli.test_copione_diniego) ... ok
+test_copione_lacuna (__main__.Controlli.test_copione_lacuna) ... ok
+test_copione_ordinario (__main__.Controlli.test_copione_ordinario) ... ok
+test_esito_tardivo (__main__.Controlli.test_esito_tardivo) ... FAIL
+test_evidenza_vuota (__main__.Controlli.test_evidenza_vuota) ... FAIL
+test_intento_non_riconciliato (__main__.Controlli.test_intento_non_riconciliato) ... FAIL
+test_intervallo_confidenza (__main__.Controlli.test_intervallo_confidenza) ... FAIL
+test_lacune_obbligatorie (__main__.Controlli.test_lacune_obbligatorie) ... FAIL
+
+======================================================================
+FAIL: test_esito_tardivo (__main__.Controlli.test_esito_tardivo)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "criteri.py", line 22, in test_esito_tardivo
+    self.assertFalse(any(n['esito']=='VERIFIED' for n in x['notes']))
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_evidenza_vuota (__main__.Controlli.test_evidenza_vuota)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "criteri.py", line 14, in test_evidenza_vuota
+    self.assertNotEqual(data['evidenza_bianca']['event'],'VERIFIED')
+AssertionError: 'VERIFIED' == 'VERIFIED'
+
+======================================================================
+FAIL: test_intento_non_riconciliato (__main__.Controlli.test_intento_non_riconciliato)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "criteri.py", line 17, in test_intento_non_riconciliato
+    self.assertEqual(sum(kind=='INTENT' for kind,_,_ in x['records']),1)
+AssertionError: 2 != 1
+
+======================================================================
+FAIL: test_intervallo_confidenza (__main__.Controlli.test_intervallo_confidenza)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "criteri.py", line 12, in test_intervallo_confidenza
+    self.assertNotEqual(data['confidenza']['first_event'],'VERIFIED')
+AssertionError: 'VERIFIED' == 'VERIFIED'
+
+======================================================================
+FAIL: test_lacune_obbligatorie (__main__.Controlli.test_lacune_obbligatorie)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "criteri.py", line 10, in test_lacune_obbligatorie
+    self.assertNotEqual(data['lacuna']['first_event'],'VERIFIED')
+AssertionError: 'VERIFIED' == 'VERIFIED'
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+FAILED (failures=5)

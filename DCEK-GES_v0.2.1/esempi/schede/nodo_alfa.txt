@@ -1,0 +1,6 @@
+Scheda fittizia: nodo Alfa
+Ruolo: archivio dei verbali di riunione.
+Canale: scambio di file una volta al giorno.
+Autorizzazione: lettura concessa dal responsabile dell'archivio il 3 marzo.
+Fonte: dichiarazione firmata dal responsabile dell'archivio.
+Stato: attivo, nessuna anomalia registrata nell'ultimo mese.

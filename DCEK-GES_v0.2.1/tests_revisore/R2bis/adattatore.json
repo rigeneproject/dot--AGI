@@ -1,0 +1,19 @@
+{
+  "llm": {
+    "target": "dcek/llm.py",
+    "mutants": 471,
+    "killed": 471,
+    "survived": 0,
+    "excluded_as_equivalent": 1,
+    "score": 1.0,
+    "seconds": 126.7,
+    "survivors": [],
+    "excluded": [
+      {
+        "line": 573,
+        "mutation": "return rimosso",
+        "source": "return None  # pragma: no mutate"
+      }
+    ]
+  }
+}

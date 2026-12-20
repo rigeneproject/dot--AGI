@@ -1,0 +1,31 @@
+{
+  "descrizione": "Nessun intoppo: due stadi verificati con evidenze, ciclo concluso in due passi.",
+  "cards": {
+    "A": "Sistema fittizio Alfa: protocollo aperto, documentazione completa.",
+    "B": "Sistema fittizio Beta: protocollo chiuso, documentazione parziale."
+  },
+  "steps": [
+    {
+      "goal": "classifica",
+      "tool": "leggi_scheda",
+      "tool_args": {"nome": "A"},
+      "observation": "Classificazione delle schede completata: Alfa compatibile, Beta non compatibile.",
+      "event": "VERIFIED",
+      "confidence": 0.9,
+      "verdict": "PASSED",
+      "evidence": ["scheda A letta", "criterio di compatibilità applicato a entrambe le schede"],
+      "tokens": 900,
+      "eur": "0.004"
+    },
+    {
+      "goal": "sintetizza",
+      "observation": "Proposta redatta: interoperabilità con Alfa tramite protocollo aperto.",
+      "event": "VERIFIED",
+      "confidence": 0.85,
+      "verdict": "PASSED",
+      "evidence": ["la proposta cita solo sistemi classificati come compatibili"],
+      "tokens": 1400,
+      "eur": "0.007"
+    }
+  ]
+}

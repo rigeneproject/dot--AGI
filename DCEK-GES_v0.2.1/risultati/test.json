@@ -1,0 +1,26 @@
+{
+  "result": "PASS",
+  "file_originali_e_del_revisore_modificati": [],
+  "originali": {
+    "eseguiti": 228,
+    "passati": 226,
+    "falliti_per_regola_cambiata": {
+      "tests.test_cli.WithAModel.test_a_cycle_runs_to_done_and_passes_the_audit": "dà per riuscito l'obiettivo 'classifica' dopo la lettura di una scheda su tre: è il rilievo 6. Il sostituto, con tutte le schede, è in tests_v021/test_cli.py",
+      "tests.test_cli.WithAModel.test_a_run_can_be_limited_and_taken_up_again": "dà per riuscito l'obiettivo 'classifica' dopo la lettura di una scheda su tre: è il rilievo 6. Il sostituto, con tutte le schede, è in tests_v021/test_cli.py"
+    },
+    "falliti_inattesi": [],
+    "attesi_falliti_ma_passati": []
+  },
+  "v0.2.1": {
+    "eseguiti": 84,
+    "passati": 84,
+    "falliti": []
+  },
+  "revisore": {
+    "criteri": "OK",
+    "criteri_ok": true,
+    "copertura_ok": true,
+    "combinazioni_incomplete_ammesse": 0,
+    "combinazione_completa": "VERIFIED"
+  }
+}

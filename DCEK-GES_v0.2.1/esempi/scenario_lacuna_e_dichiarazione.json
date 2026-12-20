@@ -1,0 +1,80 @@
+{
+  "descrizione": "Una lacuna, poi un successo dichiarato ma non provato: l'harness lo declassa a UNVERIFIED. La prudenza sale a 2 e impone confronto e controverifica prima della sintesi.",
+  "cards": {
+    "A": "Sistema fittizio Alfa: protocollo aperto, campo 'licenza' mancante.",
+    "B": "Sistema fittizio Beta: protocollo chiuso, documentazione parziale."
+  },
+  "steps": [
+    {
+      "goal": "classifica",
+      "tool": "leggi_scheda",
+      "tool_args": {"nome": "A"},
+      "observation": "Nella scheda di Alfa manca il campo 'licenza': non posso classificare.",
+      "event": "GAP",
+      "confidence": 0.9,
+      "tokens": 700,
+      "eur": "0.003"
+    },
+    {
+      "goal": "verifica_campo",
+      "observation": "Campo 'licenza' recuperato dalla scheda aggiornata: licenza aperta.",
+      "event": "VERIFIED",
+      "confidence": 0.9,
+      "verdict": "PASSED",
+      "evidence": ["valore del campo 'licenza' riportato dalla scheda aggiornata"],
+      "tokens": 500,
+      "eur": "0.002"
+    },
+    {
+      "goal": "classifica",
+      "observation": "Classificazione completata con successo.",
+      "event": "VERIFIED",
+      "confidence": 0.95,
+      "rationale": "L'agente dichiara il completamento.",
+      "verdict": "NOT_PROVEN",
+      "gaps": ["nessun elenco delle schede classificate", "nessun criterio indicato"],
+      "tokens": 300,
+      "eur": "0.001"
+    },
+    {
+      "goal": "classifica",
+      "observation": "Alfa: compatibile (protocollo aperto, licenza aperta). Beta: non compatibile (protocollo chiuso).",
+      "event": "VERIFIED",
+      "confidence": 0.9,
+      "verdict": "PASSED",
+      "evidence": ["esito per ciascuna scheda con il criterio applicato"],
+      "tokens": 800,
+      "eur": "0.004"
+    },
+    {
+      "goal": "confronta",
+      "observation": "Confronto tra le due schede e la scheda aggiornata: nessuna incoerenza.",
+      "event": "VERIFIED",
+      "confidence": 0.85,
+      "verdict": "PASSED",
+      "evidence": ["tabella di confronto campo per campo"],
+      "tokens": 900,
+      "eur": "0.004"
+    },
+    {
+      "goal": "controverifica",
+      "observation": "Seconda verifica indipendente della classificazione: esito confermato.",
+      "event": "VERIFIED",
+      "confidence": 0.85,
+      "verdict": "PASSED",
+      "evidence": ["riclassificazione indipendente con lo stesso esito"],
+      "tokens": 900,
+      "eur": "0.004"
+    },
+    {
+      "goal": "sintetizza",
+      "observation": "Proposta redatta: interoperabilità con Alfa; lacuna iniziale sul campo 'licenza' risolta.",
+      "event": "VERIFIED",
+      "confidence": 0.85,
+      "verdict": "PASSED",
+      "evidence": ["la proposta cita il confronto e la controverifica"],
+      "tokens": 1500,
+      "eur": "0.007"
+    }
+  ]
+}

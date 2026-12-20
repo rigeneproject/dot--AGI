@@ -1,0 +1,107 @@
+{
+  "lacuna": {
+    "status": "DONE",
+    "first_event": "VERIFIED",
+    "first_validation": {
+      "evidence": [
+        "leggi_scheda(nome=alfa): «Ruolo: archivio dei verbali di riunione.»"
+      ],
+      "gaps": [
+        "Manca la classificazione obbligatoria di Beta."
+      ],
+      "verdict": "PASSED"
+    },
+    "audit": []
+  },
+  "confidenza": {
+    "status": "DONE",
+    "first_event": "VERIFIED",
+    "first_validation": {
+      "evidence": [
+        "leggi_scheda(nome=alfa): «Ruolo: archivio dei verbali di riunione.»"
+      ],
+      "gaps": [],
+      "verdict": "PASSED"
+    },
+    "audit": []
+  },
+  "evidenza_bianca": {
+    "event": "VERIFIED"
+  },
+  "budget": {
+    "limit": 20000,
+    "used": 21000,
+    "status": "DONE",
+    "audit": []
+  },
+  "interruzione": {
+    "status": "ACTIVE",
+    "records": [
+      [
+        "START",
+        null,
+        null
+      ],
+      [
+        "INTENT",
+        null,
+        1
+      ],
+      [
+        "CONTROL",
+        "PAUSE",
+        null
+      ],
+      [
+        "CONTROL",
+        "RESUME",
+        null
+      ],
+      [
+        "INTENT",
+        null,
+        2
+      ],
+      [
+        "OUTCOME",
+        "VERIFIED",
+        2
+      ]
+    ],
+    "audit": []
+  },
+  "pausa": {
+    "state_at_receipt": "PAUSED",
+    "ticks": 0,
+    "late": true,
+    "notes": [
+      {
+        "obiettivo": "classifica",
+        "esito": "VERIFIED",
+        "risposta": "Risposta arrivata durante la pausa"
+      }
+    ]
+  },
+  "scenario_lacuna_e_dichiarazione.json": {
+    "status": "DONE",
+    "steps": 7,
+    "audit": []
+  },
+  "scenario_ordinario.json": {
+    "status": "DONE",
+    "steps": 2,
+    "audit": []
+  },
+  "scenario_permesso_negato.json": {
+    "status": "DENIED",
+    "steps": 2,
+    "audit": []
+  },
+  "classi": {
+    "absent": [
+      "DENIED",
+      "PAUSE",
+      "STOP"
+    ]
+  }
+}

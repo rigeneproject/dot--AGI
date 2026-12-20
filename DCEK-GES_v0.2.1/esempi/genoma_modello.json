@@ -1,0 +1,18 @@
+{
+  "version": "0.2",
+  "target": "Claude Opus 5.5",
+  "mission": "Dalle schede fittizie di tre nodi, proporre quale collegare per primo e perché",
+  "stages": [
+    {"name": "classifica", "min_caution": 0, "reconciles": false},
+    {"name": "confronta", "min_caution": 1, "reconciles": true},
+    {"name": "controverifica", "min_caution": 2, "reconciles": false},
+    {"name": "sintetizza", "min_caution": 0, "reconciles": false}
+  ],
+  "repairs": ["verifica_campo", "verifica_fonte"],
+  "max_steps": 8,
+  "max_caution": 2,
+  "max_retries": 1,
+  "capabilities": ["leggi_scheda"],
+  "budget": {"tokens": 300000, "eur": "3.00", "reserve_tokens": 25000, "reserve_eur": "0.25"},
+  "min_confidence": 0.6
+}

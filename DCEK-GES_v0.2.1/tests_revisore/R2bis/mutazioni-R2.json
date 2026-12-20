@@ -1,0 +1,88 @@
+{
+  "kernel": {
+    "target": "dcek/kernel.py",
+    "mutants": 168,
+    "killed": 168,
+    "survived": 0,
+    "excluded_as_equivalent": 0,
+    "score": 1.0,
+    "seconds": 2.9,
+    "survivors": [],
+    "excluded": []
+  },
+  "gating": {
+    "target": "dcek/gating.py",
+    "mutants": 54,
+    "killed": 54,
+    "survived": 0,
+    "excluded_as_equivalent": 0,
+    "score": 1.0,
+    "seconds": 0.2,
+    "survivors": [],
+    "excluded": []
+  },
+  "store": {
+    "target": "dcek/store.py",
+    "mutants": 73,
+    "killed": 73,
+    "survived": 0,
+    "excluded_as_equivalent": 3,
+    "score": 1.0,
+    "seconds": 6.1,
+    "survivors": [],
+    "excluded": [
+      {
+        "line": 24,
+        "mutation": "64 diventa 65",
+        "source": "GENESIS = \"0\" * 64  # pragma: no mutate"
+      },
+      {
+        "line": 24,
+        "mutation": "64 diventa 63",
+        "source": "GENESIS = \"0\" * 64  # pragma: no mutate"
+      },
+      {
+        "line": 161,
+        "mutation": "condizione forzata a vera",
+        "source": "if con.in_transaction:  # pragma: no mutate: condizione forzata a vera"
+      }
+    ]
+  },
+  "harness": {
+    "target": "dcek/harness.py",
+    "mutants": 306,
+    "killed": 306,
+    "survived": 0,
+    "excluded_as_equivalent": 5,
+    "score": 1.0,
+    "seconds": 189.0,
+    "survivors": [],
+    "excluded": [
+      {
+        "line": 34,
+        "mutation": "5 diventa 6",
+        "source": "_ATTEMPTS = 5  # pragma: no mutate"
+      },
+      {
+        "line": 34,
+        "mutation": "5 diventa 4",
+        "source": "_ATTEMPTS = 5  # pragma: no mutate"
+      },
+      {
+        "line": 140,
+        "mutation": "return rimosso",
+        "source": "return new  # pragma: no mutate"
+      },
+      {
+        "line": 192,
+        "mutation": "return rimosso",
+        "source": "return None  # pragma: no mutate"
+      },
+      {
+        "line": 329,
+        "mutation": "return rimosso",
+        "source": "return new  # pragma: no mutate"
+      }
+    ]
+  }
+}

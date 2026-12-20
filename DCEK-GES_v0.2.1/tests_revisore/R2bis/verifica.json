@@ -1,0 +1,19 @@
+{
+  "dcek": "0.2.0",
+  "result": "PASS",
+  "kernel": {
+    "failures": [],
+    "genomes": 7,
+    "states": 4282,
+    "active": 344,
+    "transitions": 85640,
+    "walks": 2800,
+    "walks_done": 726,
+    "golden_steps": 84,
+    "checks": 169420
+  },
+  "gating": {
+    "failures": [],
+    "checks": 6124
+  }
+}

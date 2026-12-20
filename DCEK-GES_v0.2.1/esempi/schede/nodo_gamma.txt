@@ -1,0 +1,5 @@
+Scheda fittizia: nodo Gamma
+Ruolo: calendario condiviso degli impegni.
+Canale: scambio di file una volta alla settimana.
+Fonte: appunto non firmato trovato nella cartella del progetto.
+Stato: in prova da due settimane.
